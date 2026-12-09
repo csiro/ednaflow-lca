@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.1.0 - 2026-11-09 release candidate
+## 0.1.0 - 2026-12-09
 
 - Initial standalone offline adaptation of eDNAFlow LCA.
 - Added explicit taxonomy input, CLI validation, deterministic outputs, tests,
